@@ -1,0 +1,11 @@
+node_modules/
+**/node_modules/
+
+**/.env
+**/.env.*
+!**/.env.example
+NestEase-Backend/environment.env
+
+NestEase-Backend/uploads/
+NestEase-Frontend/public/uploads/
+NestEase-Backend/dist/
